@@ -17,8 +17,8 @@ let package = Package(
         // Targets can depend on other targets in this package, and on products in packages this package depends on.
         .binaryTarget(
             name: "UdentifyCommons",
-            url: "https://api.github.com/repos/fraudcom/mobile/releases/assets/595143370.zip",
-            checksum: "76785dfda79b6a2ded4e0d72796b0d2f3b024bedda1b10e9c82f1838b68abe8f"
+            url: "https://api.github.com/repos/fraudcom/mobile/releases/assets/677855614.zip",
+            checksum: "de7779dc2b58cab041ea426a15a5e0a980af716b62a8165900c8c175b5319aa7"
         )
     ]
 )
